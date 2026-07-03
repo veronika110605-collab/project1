@@ -1,0 +1,13 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(extract-text \"Skillbox Инженерия.docx\")",
+      "Read(//tmp/**)",
+      "Bash(python3 -c \"import docx; print\\('ok'\\)\")",
+      "Bash(python3 -)",
+      "Bash(where.exe python *)",
+      "Bash(py --version)",
+      "PowerShell(Get-Command node, npx, php, python, py -ErrorAction SilentlyContinue)"
+    ]
+  }
+}

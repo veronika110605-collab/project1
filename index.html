@@ -1,0 +1,755 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Skillbox Инженерия — дроны, робототехника, 3D-печать, электроника</title>
+<meta name="description" content="Онлайн-курсы по дронам, робототехнике, аддитивным технологиям и электронике. Практика с первого модуля, наставники, рассрочка.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header class="header" id="header">
+  <div class="container header__inner">
+    <a href="#top" class="logo">Skillbox <span>Инженерия</span></a>
+    <nav class="nav" id="nav">
+      <a href="#directions">Направления</a>
+      <a href="#works">Работы</a>
+      <a href="#courses">Курсы и цены</a>
+      <a href="#contacts">Контакты</a>
+    </nav>
+    <a href="#contacts" class="header-cta" id="headerCta">
+      <svg class="header-cta__icon" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M4 12h13M13 6l6 6-6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      <span class="header-cta__label" id="headerCtaLabel">Оставить заявку</span>
+      <span class="header-cta__badge" id="headerCtaBadge" hidden>★</span>
+    </a>
+    <button class="burger" id="burger" aria-label="Меню">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="mesh mesh--hero" aria-hidden="true">
+      <span class="blob blob--purple" style="top:-10%; left:-8%; width:420px; height:420px;"></span>
+      <span class="blob blob--blue" style="top:5%; right:-10%; width:480px; height:480px;"></span>
+      <span class="blob blob--green" style="bottom:-15%; left:20%; width:360px; height:360px;"></span>
+      <span class="blob blob--pink" style="bottom:-10%; right:10%; width:300px; height:300px;"></span>
+    </div>
+
+    <div class="hero__props" aria-hidden="true">
+      <span class="hero-icon hero-icon--drone float-1">
+        <svg viewBox="0 0 64 64"><defs><linearGradient id="g1" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#8CB6FF"/><stop offset="1" stop-color="#7B5CF0"/></linearGradient></defs><rect x="4" y="4" width="56" height="56" rx="18" fill="url(#g1)"/><ellipse cx="22" cy="16" rx="16" ry="7" fill="#fff" opacity=".28"/><g stroke="#fff" stroke-width="3" stroke-linecap="round" fill="none"><circle cx="20" cy="20" r="5"/><circle cx="44" cy="20" r="5"/><circle cx="20" cy="44" r="5"/><circle cx="44" cy="44" r="5"/><path d="M24 24l6 6M40 24l-6 6M24 40l6-6M40 40l-6-6"/><rect x="26" y="26" width="12" height="12" rx="3"/></g></svg>
+      </span>
+      <span class="hero-icon hero-icon--cube float-2">
+        <svg viewBox="0 0 64 64"><defs><linearGradient id="g2" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#5CE0C0"/><stop offset="1" stop-color="#4E7CFF"/></linearGradient></defs><rect x="4" y="4" width="56" height="56" rx="18" fill="url(#g2)"/><ellipse cx="22" cy="16" rx="16" ry="7" fill="#fff" opacity=".28"/><g stroke="#fff" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" fill="none"><path d="M32 16 48 24v16L32 48 16 40V24Z"/><path d="M16 24 32 32l16-8M32 32v16"/></g></svg>
+      </span>
+      <span class="hero-icon hero-icon--chip float-3">
+        <svg viewBox="0 0 64 64"><defs><linearGradient id="g3" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#FF9A5C"/><stop offset="1" stop-color="#FF5C8A"/></linearGradient></defs><rect x="4" y="4" width="56" height="56" rx="18" fill="url(#g3)"/><ellipse cx="22" cy="16" rx="16" ry="7" fill="#fff" opacity=".28"/><g stroke="#fff" stroke-width="3" stroke-linecap="round" fill="none"><rect x="22" y="22" width="20" height="20" rx="4"/><path d="M32 22v-6M32 48v-6M22 32h-6M48 32h-6M26 22v-6M38 22v-6M26 48v-6M38 48v-6"/></g></svg>
+      </span>
+      <span class="hero-icon hero-icon--star float-4">
+        <svg viewBox="0 0 64 64"><defs><linearGradient id="g4" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#FFD36E"/><stop offset="1" stop-color="#FF7A30"/></linearGradient></defs><path d="M32 6l7 16 17 2-13 12 4 17-15-9-15 9 4-17-13-12 17-2Z" fill="url(#g4)"/><ellipse cx="27" cy="20" rx="9" ry="4" fill="#fff" opacity=".35"/></svg>
+      </span>
+    </div>
+
+    <div class="container hero__inner">
+      <p class="eyebrow">Направление онлайн-обучения</p>
+      <h1 class="hero__title">Инженерия начинается не с гениальности,<br> а с практики</h1>
+      <p class="hero__subtitle">
+        Дроны, робототехника, 3D-печать и электроника — учишься собирать реальные устройства,
+        а не просто смотреть видео. Задания проверяют наставники, сложные темы разбираем по шагам.
+      </p>
+      <div class="hero__actions">
+        <a href="#courses" class="btn btn--primary btn--large">Выбрать инженерное направление</a>
+        <a href="#contacts" class="btn btn--ghost btn--large">Получить консультацию</a>
+      </div>
+      <div class="hero__partners">
+        <span>С направлением сотрудничают:</span>
+        <div class="hero__partners-list">
+          <span>НИЯУ МИФИ</span>
+          <span>ЦАТ «Ростех»</span>
+          <span>ГК «Геоскан»</span>
+          <span>«БАС Глори Эйр»</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- DIRECTIONS -->
+  <section class="directions" id="directions">
+    <div class="container">
+      <p class="section__eyebrow">Четыре линейки</p>
+      <h2 class="section__title">Выбери, с чем хочешь работать руками</h2>
+      <p class="section__lead">Для старта не нужно быть инженером — достаточно школьной математики, внимательности и готовности практиковаться.</p>
+
+      <div class="directions__grid">
+        <button class="direction-card" data-tab="drones">
+          <span class="direction-card__icon">
+            <svg viewBox="0 0 64 64"><defs><linearGradient id="dg1" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#8CB6FF"/><stop offset="1" stop-color="#7B5CF0"/></linearGradient></defs><rect x="4" y="4" width="56" height="56" rx="18" fill="url(#dg1)"/><ellipse cx="22" cy="16" rx="16" ry="7" fill="#fff" opacity=".28"/><g stroke="#fff" stroke-width="3" stroke-linecap="round" fill="none"><circle cx="20" cy="20" r="5"/><circle cx="44" cy="20" r="5"/><circle cx="20" cy="44" r="5"/><circle cx="44" cy="44" r="5"/><path d="M24 24l6 6M40 24l-6 6M24 40l6-6M40 40l-6-6"/><rect x="26" y="26" width="12" height="12" rx="3"/></g></svg>
+          </span>
+          <span class="direction-card__title">Школа дронов</span>
+          <span class="direction-card__text">Пилотирование, аэросъёмка, конструирование БПЛА и компьютерное зрение.</span>
+          <span class="direction-card__count">12 курсов</span>
+        </button>
+
+        <button class="direction-card" data-tab="robotics">
+          <span class="direction-card__icon">
+            <svg viewBox="0 0 64 64"><defs><linearGradient id="dg2" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#C08CFF"/><stop offset="1" stop-color="#FF5C8A"/></linearGradient></defs><rect x="4" y="4" width="56" height="56" rx="18" fill="url(#dg2)"/><ellipse cx="22" cy="16" rx="16" ry="7" fill="#fff" opacity=".28"/><g stroke="#fff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" fill="none"><rect x="18" y="22" width="28" height="22" rx="5"/><circle cx="27" cy="32" r="2.5" fill="#fff" stroke="none"/><circle cx="37" cy="32" r="2.5" fill="#fff" stroke="none"/><path d="M27 39h10M32 22v-6M26 16h12"/></g></svg>
+          </span>
+          <span class="direction-card__title">Школа робототехники</span>
+          <span class="direction-card__text">Код для микроконтроллеров, умный дом, Python, Linux и C++.</span>
+          <span class="direction-card__count">6 курсов</span>
+        </button>
+
+        <button class="direction-card" data-tab="additive">
+          <span class="direction-card__icon">
+            <svg viewBox="0 0 64 64"><defs><linearGradient id="dg3" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#5CE0C0"/><stop offset="1" stop-color="#4E7CFF"/></linearGradient></defs><rect x="4" y="4" width="56" height="56" rx="18" fill="url(#dg3)"/><ellipse cx="22" cy="16" rx="16" ry="7" fill="#fff" opacity=".28"/><g stroke="#fff" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" fill="none"><path d="M32 16 48 24v16L32 48 16 40V24Z"/><path d="M16 24 32 32l16-8M32 32v16"/></g></svg>
+          </span>
+          <span class="direction-card__title">Школа аддитивных технологий</span>
+          <span class="direction-card__text">3D-моделирование, 3D-печать и реверс-инжиниринг.</span>
+          <span class="direction-card__count">4 курса</span>
+        </button>
+
+        <button class="direction-card" data-tab="electronics">
+          <span class="direction-card__icon">
+            <svg viewBox="0 0 64 64"><defs><linearGradient id="dg4" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#FF9A5C"/><stop offset="1" stop-color="#FF5C8A"/></linearGradient></defs><rect x="4" y="4" width="56" height="56" rx="18" fill="url(#dg4)"/><ellipse cx="22" cy="16" rx="16" ry="7" fill="#fff" opacity=".28"/><g stroke="#fff" stroke-width="3" stroke-linecap="round" fill="none"><rect x="22" y="22" width="20" height="20" rx="4"/><path d="M32 22v-6M32 48v-6M22 32h-6M48 32h-6M26 22v-6M38 22v-6M26 48v-6M38 48v-6"/></g></svg>
+          </span>
+          <span class="direction-card__title">Курсы по электронике</span>
+          <span class="direction-card__text">Пайка, ремонт, схемотехника и проектирование печатных плат.</span>
+          <span class="direction-card__count">5 курсов</span>
+        </button>
+      </div>
+    </div>
+  </section>
+
+  <!-- WORKS SHOWCASE -->
+  <section class="showcase" id="works">
+    <div class="mesh mesh--showcase" aria-hidden="true">
+      <span class="blob blob--purple" style="top:-12%; left:-8%; width:360px; height:360px;"></span>
+      <span class="blob blob--green" style="bottom:-14%; right:-6%; width:340px; height:340px;"></span>
+    </div>
+    <div class="container">
+      <p class="section__eyebrow">Из мастерской</p>
+      <h2 class="section__title">Примеры работ</h2>
+      <p class="section__lead">Так выглядит практика на курсах: напечатанные модели, рабочий стол с принтерами и лазерная резка. Наведи на кадр, будто смотришь через видоискатель.</p>
+
+      <div class="viewfinder-controls">
+        <div class="vf-control">
+          <label for="vfLight">
+            <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><circle cx="12" cy="12" r="4.5" stroke="currentColor" stroke-width="2"/><path d="M12 2v3M12 19v3M22 12h-3M5 12H2M19.07 4.93l-2.12 2.12M7.05 16.95l-2.12 2.12M19.07 19.07l-2.12-2.12M7.05 7.05 4.93 4.93" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+            Свет
+          </label>
+          <input type="range" id="vfLight" min="40" max="160" value="100" step="1">
+          <span class="vf-control__value" id="vfLightValue">100%</span>
+        </div>
+        <div class="vf-control">
+          <label for="vfFocus">
+            <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><circle cx="12" cy="12" r="8" stroke="currentColor" stroke-width="2"/><circle cx="12" cy="12" r="3" stroke="currentColor" stroke-width="2"/><path d="M12 2v3M12 19v3M2 12h3M19 12h3" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+            Фокус
+          </label>
+          <input type="range" id="vfFocus" min="0" max="100" value="100" step="1">
+          <span class="vf-control__value" id="vfFocusValue">Резко</span>
+        </div>
+      </div>
+
+      <div class="viewfinder-grid">
+
+        <figure class="viewfinder">
+          <img src="photo/efe-yagiz-soysal-SU2yTv4Hwis-unsplash.jpg" alt="Модели, напечатанные на 3D-принтере" loading="lazy">
+          <span class="viewfinder__frame" aria-hidden="true">
+            <span class="vf-corner vf-corner--tl"></span>
+            <span class="vf-corner vf-corner--tr"></span>
+            <span class="vf-corner vf-corner--bl"></span>
+            <span class="vf-corner vf-corner--br"></span>
+            <span class="vf-crosshair"></span>
+            <span class="vf-rec"><i></i>REC</span>
+            <span class="vf-index">01 / 04</span>
+          </span>
+          <figcaption>
+            <span class="badge badge--start">3D-печать</span>
+            <span class="viewfinder__caption-text">Модели прямо из принтера</span>
+          </figcaption>
+        </figure>
+
+        <figure class="viewfinder">
+          <img src="photo/jakub-zerdzicki-MtO8S9yazeU-unsplash.jpg" alt="Рабочее место с несколькими 3D-принтерами" loading="lazy">
+          <span class="viewfinder__frame" aria-hidden="true">
+            <span class="vf-corner vf-corner--tl"></span>
+            <span class="vf-corner vf-corner--tr"></span>
+            <span class="vf-corner vf-corner--bl"></span>
+            <span class="vf-corner vf-corner--br"></span>
+            <span class="vf-crosshair"></span>
+            <span class="vf-rec"><i></i>REC</span>
+            <span class="vf-index">02 / 04</span>
+          </span>
+          <figcaption>
+            <span class="badge badge--basic">Аддитивные технологии</span>
+            <span class="viewfinder__caption-text">Мастерская с несколькими принтерами</span>
+          </figcaption>
+        </figure>
+
+        <figure class="viewfinder">
+          <img src="photo/jakub-zerdzicki-sKhzb1uyBDU-unsplash.jpg" alt="3D-принтер крупным планом" loading="lazy">
+          <span class="viewfinder__frame" aria-hidden="true">
+            <span class="vf-corner vf-corner--tl"></span>
+            <span class="vf-corner vf-corner--tr"></span>
+            <span class="vf-corner vf-corner--bl"></span>
+            <span class="vf-corner vf-corner--br"></span>
+            <span class="vf-crosshair"></span>
+            <span class="vf-rec"><i></i>REC</span>
+            <span class="vf-index">03 / 04</span>
+          </span>
+          <figcaption>
+            <span class="badge badge--advanced">3D-печать</span>
+            <span class="viewfinder__caption-text">Печатающая головка в работе</span>
+          </figcaption>
+        </figure>
+
+        <figure class="viewfinder">
+          <img src="photo/opt-lasers-KshEaH06rV8-unsplash.jpg" alt="Лазерный станок за резкой материала" loading="lazy">
+          <span class="viewfinder__frame" aria-hidden="true">
+            <span class="vf-corner vf-corner--tl"></span>
+            <span class="vf-corner vf-corner--tr"></span>
+            <span class="vf-corner vf-corner--bl"></span>
+            <span class="vf-corner vf-corner--br"></span>
+            <span class="vf-crosshair"></span>
+            <span class="vf-rec"><i></i>REC</span>
+            <span class="vf-index">04 / 04</span>
+          </span>
+          <figcaption>
+            <span class="badge badge--any">Оборудование</span>
+            <span class="viewfinder__caption-text">Лазерная резка и гравировка</span>
+          </figcaption>
+        </figure>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- COURSES & PRICES -->
+  <section class="courses" id="courses">
+    <div class="mesh mesh--courses" aria-hidden="true">
+      <span class="blob blob--blue" style="top:10%; left:-10%; width:340px; height:340px;"></span>
+      <span class="blob blob--pink" style="bottom:0%; right:-8%; width:380px; height:380px;"></span>
+    </div>
+    <div class="container">
+      <p class="section__eyebrow">Демо-цены</p>
+      <h2 class="section__title">Курсы и цены</h2>
+      <p class="section__lead">Цены условные, для демонстрационного проекта. Точную стоимость и список оборудования уточняйте на странице курса или у консультанта.</p>
+
+      <div class="tabs" id="tabs">
+        <button class="tabs__btn is-active" data-tab="drones">Школа дронов</button>
+        <button class="tabs__btn" data-tab="robotics">Робототехника</button>
+        <button class="tabs__btn" data-tab="additive">Аддитивные технологии</button>
+        <button class="tabs__btn" data-tab="electronics">Электроника</button>
+      </div>
+
+      <div class="tab-panels" id="tabPanels">
+
+        <div class="tab-panel is-active" data-panel="drones">
+          <div class="cards-grid">
+
+            <article class="course-card" data-course="Пилот дрона">
+              <div class="course-card__head">
+                <h3>Пилот дрона</h3>
+                <span class="badge badge--start">с нуля</span>
+              </div>
+              <p class="course-card__desc">Базовое пилотирование, безопасность, практика в симуляторе и на площадке.</p>
+              <div class="course-card__meta"><span>⏱ 6 месяцев</span></div>
+              <div class="course-card__price">
+                <strong>119 900 ₽</strong>
+                <span>от 5 990 ₽/мес</span>
+              </div>
+              <button class="btn btn--outline btn--small course-card__cta">Записаться</button>
+            </article>
+
+            <article class="course-card" data-course="FPV-пилотирование">
+              <div class="course-card__head">
+                <h3>FPV-пилотирование</h3>
+                <span class="badge badge--basic">базовый</span>
+              </div>
+              <p class="course-card__desc">Управление FPV-дронами, манёвры, тренировки и подготовка к съёмке.</p>
+              <div class="course-card__meta"><span>⏱ 3 месяца</span></div>
+              <div class="course-card__price">
+                <strong>69 900 ₽</strong>
+                <span>от 3 490 ₽/мес</span>
+              </div>
+              <button class="btn btn--outline btn--small course-card__cta">Записаться</button>
+            </article>
+
+            <article class="course-card" data-course="Специалист по съёмке с дрона">
+              <div class="course-card__head">
+                <h3>Специалист по съёмке с дрона</h3>
+                <span class="badge badge--start">с нуля</span>
+              </div>
+              <p class="course-card__desc">Аэросъёмка, композиция, маршруты полёта, подготовка видео.</p>
+              <div class="course-card__meta"><span>⏱ 4 месяца</span></div>
+              <div class="course-card__price">
+                <strong>89 900 ₽</strong>
+                <span>от 4 490 ₽/мес</span>
+              </div>
+              <button class="btn btn--outline btn--small course-card__cta">Записаться</button>
+            </article>
+
+            <article class="course-card" data-course="Инженер-конструктор дрона">
+              <div class="course-card__head">
+                <h3>Инженер-конструктор дрона</h3>
+                <span class="badge badge--basic">базовый</span>
+              </div>
+              <p class="course-card__desc">Конструкция БПЛА, чертежи, материалы, сборка и тестирование.</p>
+              <div class="course-card__meta"><span>⏱ 8 месяцев</span></div>
+              <div class="course-card__price">
+                <strong>169 900 ₽</strong>
+                <span>от 8 490 ₽/мес</span>
+              </div>
+              <button class="btn btn--outline btn--small course-card__cta">Записаться</button>
+            </article>
+
+            <article class="course-card" data-course="Программист дронов">
+              <div class="course-card__head">
+                <h3>Программист дронов</h3>
+                <span class="badge badge--basic">базовый</span>
+              </div>
+              <p class="course-card__desc">Код для беспилотников, автопилоты, датчики, навигация.</p>
+              <div class="course-card__meta"><span>⏱ 9 месяцев</span></div>
+              <div class="course-card__price">
+                <strong>179 900 ₽</strong>
+                <span>от 8 990 ₽/мес</span>
+              </div>
+              <button class="btn btn--outline btn--small course-card__cta">Записаться</button>
+            </article>
+
+            <article class="course-card" data-course="Анализ данных с дронов">
+              <div class="course-card__head">
+                <h3>Анализ данных с дронов</h3>
+                <span class="badge badge--basic">базовый</span>
+              </div>
+              <p class="course-card__desc">Обработка снимков, карты, модели местности, отчёты.</p>
+              <div class="course-card__meta"><span>⏱ 5 месяцев</span></div>
+              <div class="course-card__price">
+                <strong>109 900 ₽</strong>
+                <span>от 5 490 ₽/мес</span>
+              </div>
+              <button class="btn btn--outline btn--small course-card__cta">Записаться</button>
+            </article>
+
+            <article class="course-card" data-course="Компьютерное зрение для БПЛА">
+              <div class="course-card__head">
+                <h3>Компьютерное зрение для БПЛА</h3>
+                <span class="badge badge--advanced">продвинутый</span>
+              </div>
+              <p class="course-card__desc">Распознавание объектов, ML-модели, задачи навигации.</p>
+              <div class="course-card__meta"><span>⏱ 6 месяцев</span></div>
+              <div class="course-card__price">
+                <strong>139 900 ₽</strong>
+                <span>от 6 990 ₽/мес</span>
+              </div>
+              <button class="btn btn--outline btn--small course-card__cta">Записаться</button>
+            </article>
+
+            <article class="course-card" data-course="Геодезия с дронами">
+              <div class="course-card__head">
+                <h3>Геодезия с дронами</h3>
+                <span class="badge badge--basic">базовый</span>
+              </div>
+              <p class="course-card__desc">Съёмка территорий, ортофотопланы, измерения и карты.</p>
+              <div class="course-card__meta"><span>⏱ 4 месяца</span></div>
+              <div class="course-card__price">
+                <strong>94 900 ₽</strong>
+                <span>от 4 745 ₽/мес</span>
+              </div>
+              <button class="btn btn--outline btn--small course-card__cta">Записаться</button>
+            </article>
+
+            <article class="course-card" data-course="Дроны в промышленности">
+              <div class="course-card__head">
+                <h3>Дроны в промышленности</h3>
+                <span class="badge badge--basic">базовый</span>
+              </div>
+              <p class="course-card__desc">Мониторинг объектов, инспекция, безопасность, регламенты.</p>
+              <div class="course-card__meta"><span>⏱ 4 месяца</span></div>
+              <div class="course-card__price">
+                <strong>99 900 ₽</strong>
+                <span>от 4 995 ₽/мес</span>
+              </div>
+              <button class="btn btn--outline btn--small course-card__cta">Записаться</button>
+            </article>
+
+            <article class="course-card" data-course="Сборка и настройка квадрокоптера">
+              <div class="course-card__head">
+                <h3>Сборка и настройка квадрокоптера</h3>
+                <span class="badge badge--start">с нуля</span>
+              </div>
+              <p class="course-card__desc">Компоненты, пайка, настройка полётного контроллера.</p>
+              <div class="course-card__meta"><span>⏱ 3 месяца</span></div>
+              <div class="course-card__price">
+                <strong>79 900 ₽</strong>
+                <span>от 3 995 ₽/мес</span>
+              </div>
+              <button class="btn btn--outline btn--small course-card__cta">Записаться</button>
+            </article>
+
+            <article class="course-card" data-course="Безопасность полётов БПЛА">
+              <div class="course-card__head">
+                <h3>Безопасность полётов БПЛА</h3>
+                <span class="badge badge--any">любой</span>
+              </div>
+              <p class="course-card__desc">Правила, чек-листы, риски, подготовка к вылету.</p>
+              <div class="course-card__meta"><span>⏱ 1 месяц</span></div>
+              <div class="course-card__price">
+                <strong>29 900 ₽</strong>
+                <span>от 1 495 ₽/мес</span>
+              </div>
+              <button class="btn btn--outline btn--small course-card__cta">Записаться</button>
+            </article>
+
+            <article class="course-card course-card--pro" data-course="Профессия: инженер беспилотных систем">
+              <div class="course-card__head">
+                <h3>Профессия: инженер беспилотных систем</h3>
+                <span class="badge badge--start">с нуля</span>
+              </div>
+              <p class="course-card__desc">Большая программа: пилотирование, проектирование, программирование и итоговый проект.</p>
+              <div class="course-card__meta"><span>⏱ 12 месяцев</span></div>
+              <div class="course-card__price">
+                <strong>229 900 ₽</strong>
+                <span>от 11 495 ₽/мес</span>
+              </div>
+              <button class="btn btn--outline btn--small course-card__cta">Записаться</button>
+            </article>
+
+          </div>
+        </div>
+
+        <div class="tab-panel" data-panel="robotics">
+          <div class="cards-grid">
+
+            <article class="course-card course-card--pro" data-course="Программист роботов">
+              <div class="course-card__head">
+                <h3>Программист роботов</h3>
+                <span class="badge badge--start">с нуля</span>
+              </div>
+              <p class="course-card__desc">Основы робототехники, микроконтроллеры, датчики, код и итоговый проект.</p>
+              <div class="course-card__meta"><span>⏱ 10 месяцев</span></div>
+              <div class="course-card__price">
+                <strong>199 900 ₽</strong>
+                <span>от 9 995 ₽/мес</span>
+              </div>
+              <button class="btn btn--outline btn--small course-card__cta">Записаться</button>
+            </article>
+
+            <article class="course-card" data-course="Инженер умного дома">
+              <div class="course-card__head">
+                <h3>Инженер умного дома</h3>
+                <span class="badge badge--start">с нуля</span>
+              </div>
+              <p class="course-card__desc">Контроллеры, сценарии автоматизации, датчики, системы управления.</p>
+              <div class="course-card__meta"><span>⏱ 6 месяцев</span></div>
+              <div class="course-card__price">
+                <strong>139 900 ₽</strong>
+                <span>от 6 995 ₽/мес</span>
+              </div>
+              <button class="btn btn--outline btn--small course-card__cta">Записаться</button>
+            </article>
+
+            <article class="course-card" data-course="Python для инженеров">
+              <div class="course-card__head">
+                <h3>Python для инженеров</h3>
+                <span class="badge badge--start">с нуля</span>
+              </div>
+              <p class="course-card__desc">Python для расчётов, автоматизации и работы с устройствами.</p>
+              <div class="course-card__meta"><span>⏱ 4 месяца</span></div>
+              <div class="course-card__price">
+                <strong>79 900 ₽</strong>
+                <span>от 3 995 ₽/мес</span>
+              </div>
+              <button class="btn btn--outline btn--small course-card__cta">Записаться</button>
+            </article>
+
+            <article class="course-card" data-course="Linux для робототехников">
+              <div class="course-card__head">
+                <h3>Linux для робототехников</h3>
+                <span class="badge badge--basic">базовый</span>
+              </div>
+              <p class="course-card__desc">Терминал, настройка окружения, работа с устройствами и процессами.</p>
+              <div class="course-card__meta"><span>⏱ 3 месяца</span></div>
+              <div class="course-card__price">
+                <strong>59 900 ₽</strong>
+                <span>от 2 995 ₽/мес</span>
+              </div>
+              <button class="btn btn--outline btn--small course-card__cta">Записаться</button>
+            </article>
+
+            <article class="course-card" data-course="C++ для робототехников">
+              <div class="course-card__head">
+                <h3>C++ для робототехников</h3>
+                <span class="badge badge--basic">базовый</span>
+              </div>
+              <p class="course-card__desc">Синтаксис, алгоритмы, работа с памятью, задачи для embedded-систем.</p>
+              <div class="course-card__meta"><span>⏱ 5 месяцев</span></div>
+              <div class="course-card__price">
+                <strong>99 900 ₽</strong>
+                <span>от 4 995 ₽/мес</span>
+              </div>
+              <button class="btn btn--outline btn--small course-card__cta">Записаться</button>
+            </article>
+
+            <article class="course-card" data-course="Математика для робототехников">
+              <div class="course-card__head">
+                <h3>Математика для робототехников</h3>
+                <span class="badge badge--basic">базовый</span>
+              </div>
+              <p class="course-card__desc">Линейная алгебра, векторы, матрицы, основы движения и расчётов.</p>
+              <div class="course-card__meta"><span>⏱ 4 месяца</span></div>
+              <div class="course-card__price">
+                <strong>69 900 ₽</strong>
+                <span>от 3 495 ₽/мес</span>
+              </div>
+              <button class="btn btn--outline btn--small course-card__cta">Записаться</button>
+            </article>
+
+          </div>
+        </div>
+
+        <div class="tab-panel" data-panel="additive">
+          <div class="cards-grid">
+
+            <article class="course-card course-card--pro" data-course="Специалист по 3D-печати и реверс-инжинирингу">
+              <div class="course-card__head">
+                <h3>Специалист по 3D-печати и реверс-инжинирингу</h3>
+                <span class="badge badge--start">с нуля</span>
+              </div>
+              <p class="course-card__desc">Большая программа: моделирование, сканирование, печать, дефекты, итоговый проект.</p>
+              <div class="course-card__meta"><span>⏱ 10 месяцев</span></div>
+              <div class="course-card__price">
+                <strong>189 900 ₽</strong>
+                <span>от 9 495 ₽/мес</span>
+              </div>
+              <button class="btn btn--outline btn--small course-card__cta">Записаться</button>
+            </article>
+
+            <article class="course-card" data-course="Основы проектирования и 3D-моделирования">
+              <div class="course-card__head">
+                <h3>Основы проектирования и 3D-моделирования</h3>
+                <span class="badge badge--start">с нуля</span>
+              </div>
+              <p class="course-card__desc">Чертежи, формы, 3D-модели, подготовка простых изделий.</p>
+              <div class="course-card__meta"><span>⏱ 4 месяца</span></div>
+              <div class="course-card__price">
+                <strong>89 900 ₽</strong>
+                <span>от 4 495 ₽/мес</span>
+              </div>
+              <button class="btn btn--outline btn--small course-card__cta">Записаться</button>
+            </article>
+
+            <article class="course-card" data-course="Реверс-инжиниринг">
+              <div class="course-card__head">
+                <h3>Реверс-инжиниринг</h3>
+                <span class="badge badge--basic">базовый</span>
+              </div>
+              <p class="course-card__desc">3D-сканирование, восстановление геометрии, создание цифровых копий.</p>
+              <div class="course-card__meta"><span>⏱ 4 месяца</span></div>
+              <div class="course-card__price">
+                <strong>99 900 ₽</strong>
+                <span>от 4 995 ₽/мес</span>
+              </div>
+              <button class="btn btn--outline btn--small course-card__cta">Записаться</button>
+            </article>
+
+            <article class="course-card" data-course="Технологии 3D-печати">
+              <div class="course-card__head">
+                <h3>Технологии 3D-печати</h3>
+                <span class="badge badge--start">с нуля</span>
+              </div>
+              <p class="course-card__desc">Материалы, принтеры, слайсеры, подготовка и печать изделий.</p>
+              <div class="course-card__meta"><span>⏱ 5 месяцев</span></div>
+              <div class="course-card__price">
+                <strong>109 900 ₽</strong>
+                <span>от 5 495 ₽/мес</span>
+              </div>
+              <button class="btn btn--outline btn--small course-card__cta">Записаться</button>
+            </article>
+
+          </div>
+        </div>
+
+        <div class="tab-panel" data-panel="electronics">
+          <div class="cards-grid">
+
+            <article class="course-card course-card--pro" data-course="Полный курс электроники">
+              <div class="course-card__head">
+                <h3>Полный курс электроники</h3>
+                <span class="badge badge--start">с нуля</span>
+              </div>
+              <p class="course-card__desc">Базовая электроника, компоненты, схемы, измерения, практика.</p>
+              <div class="course-card__meta"><span>⏱ 8 месяцев</span></div>
+              <div class="course-card__price">
+                <strong>129 900 ₽</strong>
+                <span>от 6 495 ₽/мес</span>
+              </div>
+              <button class="btn btn--outline btn--small course-card__cta">Записаться</button>
+            </article>
+
+            <article class="course-card" data-course="Пайка электроники">
+              <div class="course-card__head">
+                <h3>Пайка электроники</h3>
+                <span class="badge badge--start">с нуля</span>
+              </div>
+              <p class="course-card__desc">Инструменты, техника пайки, типовые ошибки, безопасность.</p>
+              <div class="course-card__meta"><span>⏱ 1 месяц</span></div>
+              <div class="course-card__price">
+                <strong>29 900 ₽</strong>
+                <span>от 1 495 ₽/мес</span>
+              </div>
+              <button class="btn btn--outline btn--small course-card__cta">Записаться</button>
+            </article>
+
+            <article class="course-card" data-course="Ремонт электроники">
+              <div class="course-card__head">
+                <h3>Ремонт электроники</h3>
+                <span class="badge badge--basic">базовый</span>
+              </div>
+              <p class="course-card__desc">Диагностика, поиск неисправностей, замена компонентов.</p>
+              <div class="course-card__meta"><span>⏱ 4 месяца</span></div>
+              <div class="course-card__price">
+                <strong>79 900 ₽</strong>
+                <span>от 3 995 ₽/мес</span>
+              </div>
+              <button class="btn btn--outline btn--small course-card__cta">Записаться</button>
+            </article>
+
+            <article class="course-card" data-course="Электроника и схемотехника">
+              <div class="course-card__head">
+                <h3>Электроника и схемотехника</h3>
+                <span class="badge badge--start">с нуля</span>
+              </div>
+              <p class="course-card__desc">Компоненты, законы цепей, схемы, расчёты, макетирование.</p>
+              <div class="course-card__meta"><span>⏱ 5 месяцев</span></div>
+              <div class="course-card__price">
+                <strong>89 900 ₽</strong>
+                <span>от 4 495 ₽/мес</span>
+              </div>
+              <button class="btn btn--outline btn--small course-card__cta">Записаться</button>
+            </article>
+
+            <article class="course-card" data-course="Проектирование печатных плат в Altium Designer">
+              <div class="course-card__head">
+                <h3>Проектирование печатных плат в Altium Designer</h3>
+                <span class="badge badge--basic">базовый</span>
+              </div>
+              <p class="course-card__desc">Разработка плат, трассировка, подготовка к производству.</p>
+              <div class="course-card__meta"><span>⏱ 4 месяца</span></div>
+              <div class="course-card__price">
+                <strong>99 900 ₽</strong>
+                <span>от 4 995 ₽/мес</span>
+              </div>
+              <button class="btn btn--outline btn--small course-card__cta">Записаться</button>
+            </article>
+
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACTS -->
+  <section class="contacts" id="contacts">
+    <div class="mesh mesh--contacts" aria-hidden="true">
+      <span class="blob blob--purple" style="top:-10%; right:10%; width:400px; height:400px;"></span>
+      <span class="blob blob--green" style="bottom:-15%; left:-8%; width:340px; height:340px;"></span>
+    </div>
+    <div class="container contacts__inner">
+
+      <div class="contacts__info">
+        <p class="section__eyebrow">Свяжемся и подберём программу</p>
+        <h2 class="section__title">Контакты</h2>
+        <p class="section__lead">Оставь заявку — консультант поможет сравнить направления, учесть опыт, цели и бюджет.</p>
+
+        <ul class="contacts__list">
+          <li>
+            <span class="contacts__label">Площадка</span>
+            <span class="contacts__value">skillbox.ru <span class="contacts__muted">/ раздел «Инженерия»</span></span>
+          </li>
+          <li>
+            <span class="contacts__label">Формат связи</span>
+            <span class="contacts__value">Заявка на сайте, консультация с менеджером, подбор программы</span>
+          </li>
+        </ul>
+
+        <div class="contacts__terms">
+          <div class="term">
+            <strong>Старт в любое время</strong>
+            <span>После оплаты — доступ к личному кабинету сразу или с ближайшего потока</span>
+          </div>
+          <div class="term">
+            <strong>Рассрочка до 20 месяцев</strong>
+            <span>Точные условия зависят от курса и банка-партнёра</span>
+          </div>
+          <div class="term">
+            <strong>Доступ +12 месяцев</strong>
+            <span>Материалы остаются доступны после завершения программы</span>
+          </div>
+          <div class="term">
+            <strong>Сертификат или диплом</strong>
+            <span>Формат документа зависит от программы</span>
+          </div>
+        </div>
+
+        <div class="contacts__cta-row">
+          <a href="#contacts-form" class="btn btn--primary">Подобрать курс</a>
+          <a href="#contacts-form" class="btn btn--ghost">Сравнить программы</a>
+        </div>
+      </div>
+
+      <form class="contacts__form" id="contacts-form">
+        <h3>Получить консультацию</h3>
+        <p class="contacts__form-selected" id="selectedCourse" hidden>
+          Курс: <strong id="selectedCourseName"></strong>
+        </p>
+
+        <label>
+          Имя
+          <input type="text" name="name" placeholder="Как к вам обращаться" required>
+        </label>
+
+        <label>
+          Телефон или e-mail
+          <input type="text" name="contact" placeholder="+7 ... или name@mail.ru" required>
+        </label>
+
+        <label>
+          Направление
+          <select name="direction">
+            <option value="Школа дронов">Школа дронов</option>
+            <option value="Школа робототехники">Школа робототехники</option>
+            <option value="Школа аддитивных технологий">Школа аддитивных технологий</option>
+            <option value="Курсы по электронике">Курсы по электронике</option>
+            <option value="Не знаю, нужна консультация">Не знаю, нужна консультация</option>
+          </select>
+        </label>
+
+        <button type="submit" class="btn btn--primary btn--large contacts__submit">Начать с нуля</button>
+        <p class="contacts__note" id="formNote"></p>
+      </form>
+
+    </div>
+  </section>
+
+</main>
+
+<footer class="footer">
+  <div class="container footer__inner">
+    <span>Skillbox Инженерия — демонстрационный проект</span>
+    <span>Цены и условия на сайте условные, для демонстрационного проекта</span>
+  </div>
+</footer>
+
+<script src="js/script.js"></script>
+</body>
+</html>
